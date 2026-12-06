@@ -1,0 +1,10 @@
+Mapa de enlistamiento EW4All (PWA, funciona sin internet)
+
+Contenido: index.html (todo el mapa y los datos), sw.js (modo sin conexión), manifest.webmanifest e iconos.
+
+Para publicarlo (necesita https para el GPS y para instalarse):
+1. Sube estos 5 archivos a una misma carpeta de GitHub Pages (o cualquier hosting https).
+2. Abre la dirección en Chrome del teléfono, espera a que cargue una vez con internet y elige «Instalar aplicación» / «Agregar a pantalla de inicio».
+3. Con internet, entra a cada sector y toca «Guardar mapa base» para dejar guardadas las calles. Sin mapa base también funcionan límites, manzanas, edificaciones y entradas.
+
+Las marcas de edificaciones se guardan solo en cada teléfono.
